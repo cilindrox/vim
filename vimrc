@@ -95,6 +95,9 @@ augroup vimrcIni
     \ if &ft !=? 'gitcommit' && line("'\"") > 0 && line("'\"") <= line("$") |
     \   exe "normal g`\"" |
     \ endif
+
+  packadd! osc52
+  autocmd VimEnter * ++once set clipmethod+=osc52
 augroup END
 
 " Theme {
