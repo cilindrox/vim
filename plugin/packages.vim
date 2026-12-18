@@ -52,7 +52,8 @@ let g:ctrlp_buftag_types = {
 let g:UltiSnipsJumpForwardTrigger  = '<tab>'
 let g:UltiSnipsJumpBackwardTrigger = '<s-tab>'
 
-let g:go_addtags_transform           = 'camelcase'
+let g:go_version_warning   = 0
+let g:go_addtags_transform = 'camelcase'
 " let g:go_def_mode    = 'gopls'
 " let g:go_info_mode   = 'gopls'"
 " let g:go_fmt_command = 'gopls'
