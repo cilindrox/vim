@@ -30,7 +30,7 @@ scriptencoding utf-8
   set undofile               " Enable undo history, disable swap.
   set undodir=$HOME/.config/vim/undo//
   set noswapfile
-  set clipboard+=unnamedplus " Copy to clipboard.
+  set clipboard=unnamedplus  " Copy to clipboard.
   set expandtab              " Soft tabs, 2 spaces by default.
   set tabstop=2
   set shiftwidth=2
