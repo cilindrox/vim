@@ -115,6 +115,11 @@ augroup END
 " }
 
 " Mappings {
+  silent! nunmap gra
+  silent! nunmap gri
+  silent! nunmap grn
+  silent! nunmap grr
+
   let mapleader="\<SPACE>"
 
   " Quicker window movement
@@ -190,15 +195,13 @@ function! ToggleColors()
   hi User2 guifg=#000000 guibg=#959ca6 gui=BOLD
   hi User3 guifg=#acacac guibg=#595959
 
-  set statusline=
-  set statusline+=%2*\ %{g:currentmode[mode()]}\ %*
+  set statusline=%2*\ %{g:currentmode[mode()]}\ %*
   set statusline+=%1*\ %.80f\ %m
   set statusline+=%=%{ObsessionStatus()}
   set statusline+=%1*\ %.20{StatuslineGit()}
   set statusline+=\ \|\ %y\ %*
-  set statusline+=%3*
   set statusline+=%3*\ %3p%%\ %*
-  set statusline+=%*\ %5l:%-4c
+  set statusline+=\ %5l:%-4c
 
   let g:currentmode={
         \ 'n': 'NORMAL',
