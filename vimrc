@@ -191,9 +191,10 @@ function! ToggleColors()
   if &diff | colorscheme base16-flat | else | colorscheme antiphoton | endif
 
   " Statusline {
-  hi User1 guifg=#FFFFFF guibg=#191f26
-  hi User2 guifg=#000000 guibg=#959ca6 gui=BOLD
-  hi User3 guifg=#acacac guibg=#595959
+  hi User1 guifg=#FFFFFF guibg=#191f26 ctermfg=231 ctermbg=235 cterm=NONE gui=NONE
+  hi User2 guifg=#000000 guibg=#959ca6 ctermfg=0   ctermbg=247 cterm=NONE gui=NONE
+  hi User3 guifg=#acacac guibg=#595959 ctermfg=145 ctermbg=240 cterm=NONE gui=NONE
+  hi User4 guifg=#af5fd7 guibg=#e4e4e4 ctermfg=134 ctermbg=254 cterm=bold gui=bold
 
   set statusline=%2*\ %{g:currentmode[mode()]}\ %*
   set statusline+=%1*\ %.80f\ %m
@@ -201,7 +202,7 @@ function! ToggleColors()
   set statusline+=%1*\ %.20{StatuslineGit()}
   set statusline+=\ \|\ %y\ %*
   set statusline+=%3*\ %3p%%\ %*
-  set statusline+=\ %5l:%-4c
+  set statusline+=%4*\ %5l:%-4c
 
   let g:currentmode={
         \ 'n': 'NORMAL',
